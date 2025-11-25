@@ -1,0 +1,19 @@
+{
+  "ts-node": {
+    "transpileOnly": true
+  },
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "commonjs",
+    "sourceMap": false,
+    "outDir": "dist",
+    "allowJs": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "typeRoots": ["./node_modules/@types", "./@types"],
+    // "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*", "@types"],
+  "exclude": ["config", "node_modules", "db", "dist", "**/*.spec.ts"]
+}

@@ -1,0 +1,53 @@
+app:
+  owner: ~
+  name: 'localhost'
+  logger: {}
+database:
+  host: localhost
+  port: 5432
+  user: admin
+  password: admin
+  database: trade
+rpc:
+  url: ~
+  stakedConnectionUrl: ~
+  wsUrl: ~
+  commitment: processed
+  geyser:
+    url: ~
+    token: ~
+solana:
+  network: mainnet-beta
+jito:
+  enabled: true
+  grpcUrl: mainnet.block-engine.jito.wtf
+  authorizationKey: ~
+  tipAddresses:
+    - 96gYZGLnJYVFmbjzopPSU6QiEV5fGqZNyN9nmNhvrZU5
+    - HFqU5x63VTqvQss8hp11i4wVV8bD44PvwucfZ2bU7gRe
+    - Cw8CFyM9FkoMi7K7Crf6HNQqf4uEMzpKw6QNghXLvLkY
+    - ADaUMid9yfUytqMBgopwjb2DTLSokTSzL1zt6iGPaS49
+    - DfXygSm4jCyNCybVYYK6DwvWqjKee8pbDmJGcLWNDXjh
+    - ADuUkR4vqLUMWXxW9gh6D6L8pMSawimctcNZ5pGwDcEt
+    - DttWaMuVvTiduZRnguLF7jNxTgiMBZ1hyAumKUiL2KRL
+    - 3AVi9Tg9Uo68tJfuvoKvqKNWKkC5wPdSSdeBnizKZ6jT
+arbitrage:
+  baseMint: ~
+  tipPercent: 10
+  tradeMinAmount: 0.0001
+  tradeMaxAmount: 0.1
+  minProfitLamports: 5000
+  arbCheckerPoolSize: 50
+  minDiffLamportsAfterTx: 1000000
+  processingTokenLockReleaseMs: 100
+  quoteMaxAccounts: 20
+jupyter:
+  apiUrl: ~
+  wrapAndUnwrapSol: false
+  useSharedAccounts: false
+  dynamicComputeUnitLimit: true
+  skipUserAccountsRpcCalls: false
+  computeUnitPriceMicroLamports: 1000000
+  blockhashSlotsToExpiry: 3
+tx:
+  useNonceAccounts: false

@@ -1,0 +1,43 @@
+app:
+  name: APP_NAME
+  owner: APP_OWNER
+database:
+  host: DB_HOST
+  port: DB_PORT
+  user: DB_USER
+  password: DB_PASSWORD
+  database: DB_NAME
+rpc:
+  url: RPC_URL
+  stakedConnectionUrl: RPC_STAKED_CONNECTION_URL
+  wsUrl: RPC_WS_URL
+  commitment: RPC_COMMITMENT
+  geyser:
+    url: GEYSER_URL
+    token: GEYSER_TOKEN
+solana:
+  network: SOLANA_NETWORK
+jito:
+  grpcUrl: JITO_GRPC_URL
+  enabled: JITO_ENABLED
+  authorizationKey: JITO_AUTH_KEY
+arbitrage:
+  baseMint: ARB_BASE_MINT
+  tipPercent: ARB_TIP_PERCENTAGE
+  tradeMinAmount: ARB_TRADE_MIN_AMOUNT
+  tradeMaxAmount: ARB_TRADE_MAX_AMOUNT
+  minProfitLamports: ARB_MIN_PROFIT_LAMPORTS
+  arbCheckerPoolSize: ARB_CHECKER_POOL_SIZE
+  minDiffLamportsAfterTx: ARB_MIN_DIFF_LAMPORTS_AFTER_TX
+  processingTokenLockReleaseMs: ARB_PROCESSING_TOKEN_LOCK_RELEASE_MS
+  quoteMaxAccounts: ARB_QUOTE_MAX_ACCOUNTS
+jupyter:
+  apiUrl: JUPYTER_SWAP_API_URL
+  wrapAndUnwrapSol: JUPYTER_WRAP_UNWRAP_SOL
+  useSharedAccounts: JUPYTER_USE_SHARED_ACCOUNTS
+  dynamicComputeUnitLimit: JUPYTER_DYANMIC_COMPUTE_UNIT_LIMIT
+  skipUserAccountsRpcCalls: JUPYTER_SKIP_USER_ACCOUNTS_RPC_CALLS
+  computeUnitPriceMicroLamports: JUPYTER_COMPUTE_UNIT_MICRO_LAMPORTS
+  blockhashSlotsToExpiry: JUPYTER_BLOCK_HASH_SLOT_TO_EXPIRY
+tx:
+  useNonceAccounts: TX_USE_NONCE_ACCOUNTS
